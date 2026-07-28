@@ -10,6 +10,6 @@
 <br />
 
 <!-- Replace these links with your actual URLs -->
-[carrd](https://kitamori.carrd.co) &nbsp; [atabook](https://friedchicken.atabook.org/) &nbsp; [rentry♡](https://rentry.co/nokitkat)
+[carrd](https://kitamori.carrd.co) &nbsp; [atabook](https://friedchicken.atabook.org/) &nbsp; [rentry](https://rentry.co/nokitkat)
 
 </div>
