@@ -9,7 +9,7 @@
   <!-- 2. The centered text links -->
   <p>
     <a href="https://kitamori.carrd.co/">carrd</a> &nbsp;
-    <a href="https://friedchicken.atabook.org/">atabook</a> &nbsp;
+    <a href="https://nightofthedevourer.atabook.org/">atabook</a> &nbsp;
     <a href="https://rentry.co/nokitkat4you">rentry♡</a>
   </p>
 
