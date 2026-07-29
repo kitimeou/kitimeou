@@ -1,8 +1,10 @@
 
 
 <div align="center">
-<img width="2048" height="2048" alt="627906581-469bfa93-359c-41c6-8680-732ca6caac32" src="https://github.com/user-attachments/assets/f78c4af4-0d57-4320-8079-c65921e2f942" />
-  <img width="650" height="111" alt="3685022bu48qqeri2" src="https://github.com/user-attachments/assets/6f3b81af-897e-4133-99a6-93964af368d0" />
+  <img width="900" height="120" alt="tumblr_631a1cda0de61dfc4db1d8fb448c0e1c_b8a214c1_540" src="https://github.com/user-attachments/assets/7659d7d1-a58a-4ff6-89c3-3ac25f316642" />
+<img width="800" height="800" alt="627906581-469bfa93-359c-41c6-8680-732ca6caac32" src="https://github.com/user-attachments/assets/f78c4af4-0d57-4320-8079-c65921e2f942" />
+
+
 <!-- This adds the transparent space or title at the top -->
 <br />
   <!-- This adds the transparent space or title at the top -->
@@ -17,4 +19,9 @@
 <!-- Replace these links with your actual URLs -->
 [carrd](https://kitamori.carrd.co) &nbsp; [atabook](https://friedchicken.atabook.org/) &nbsp; [rentry](https://rentry.co/nokitkat)
 
-</div>
+  <!-- This adds the transparent space or title at the top -->
+<br />
+  <!-- This adds the transparent space or title at the top -->
+<br />
+ <img width="900" height="99" alt="images" src="https://github.com/user-attachments/assets/99ff5960-86a4-41f8-a5f2-70ef2a1c0f32" />
+
