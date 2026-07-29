@@ -1,0 +1,21 @@
+<div align="center">
+<img width="900" height="100" alt="tumblr_631a1cda0de61dfc4db1d8fb448c0e1c_b8a214c1_540" src="https://github.com/user-attachments/assets/6dffb5fe-7310-4c21-886a-9a0287c9c850" />
+  <!-- 1. The main display image -->
+  <img width="780" height="750" alt="cd8a5290-6b67-4f7c-9a04-ce392a2b68f8" src="https://github.com/user-attachments/assets/2867bedf-940a-43b5-bb6f-94b4061d1962" />
+  
+  
+  <br><br>
+
+  <!-- 2. The centered text links -->
+  <p>
+    <a href="https://kitamori.carrd.co/">carrd</a> &nbsp;
+    <a href="https://friedchicken.atabook.org/">atabook</a> &nbsp;
+    <a href="https://rentry.co/nokitkat4you">rentry♡</a>
+  </p>
+
+<img width="350" height="350" alt="3bf745bc-68b0-4ddc-8d01-4ab54fbb824f" src="https://github.com/user-attachments/assets/cfa9737b-d7d7-4bf8-9830-6113efbe7b03" />
+</div>
+
+
+
+
