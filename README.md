@@ -5,9 +5,12 @@
   
   
   <br><br>
+  " night of the devourer ..."
+  <br><br>
+    <img width="1027" height="180" alt="2538cc92-0231-4426-b7c8-d443256f290f" src="https://github.com/user-attachments/assets/2c5a30c8-4ef3-4537-a432-8afb7389bb26" />
 
   <!-- 2. The centered text links -->
-  <p>
+<p></p>
     <a href="https://kitamori.carrd.co/">carrd</a> &nbsp;
     <a href="https://nightofthedevourer.atabook.org/">atabook</a> &nbsp;
     <a href="https://rentry.co/nokitkat">rentry♡</a>
