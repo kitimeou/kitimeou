@@ -1,5 +1,6 @@
 <div align="center">
 <img width="900" height="100" alt="tumblr_631a1cda0de61dfc4db1d8fb448c0e1c_b8a214c1_540" src="https://github.com/user-attachments/assets/6dffb5fe-7310-4c21-886a-9a0287c9c850" />
+    <img width="1027" height="180" alt="2538cc92-0231-4426-b7c8-d443256f290f" src="https://github.com/user-attachments/assets/2c5a30c8-4ef3-4537-a432-8afb7389bb26" />
   <!-- 1. The main display image -->
   <img width="780" height="750" alt="cd8a5290-6b67-4f7c-9a04-ce392a2b68f8" src="https://github.com/user-attachments/assets/2867bedf-940a-43b5-bb6f-94b4061d1962" />
   
@@ -7,7 +8,6 @@
   <br><br>
   " night of the devourer ..."
   <br><br>
-    <img width="1027" height="180" alt="2538cc92-0231-4426-b7c8-d443256f290f" src="https://github.com/user-attachments/assets/2c5a30c8-4ef3-4537-a432-8afb7389bb26" />
 
   <!-- 2. The centered text links -->
 <p></p>
