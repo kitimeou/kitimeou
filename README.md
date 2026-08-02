@@ -6,6 +6,9 @@
   
   
   <br><br>
+      <p></p>
+    <a href="https://hits.sh/github.com/kitimeou/"><img alt="Hits" src="https://hits.sh/github.com/kitimeou.svg?label=bats%20(%E0%B9%91%E1%B5%94%E2%A4%99%E1%B5%94%E0%B9%91)&color=370808&labelColor=c91212"/></a>
+    
   " night of the devourer ..."
   <br><br>
 
