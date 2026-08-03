@@ -5,10 +5,10 @@
   <img width="780" height="750" alt="cd8a5290-6b67-4f7c-9a04-ce392a2b68f8" src="https://github.com/user-attachments/assets/2867bedf-940a-43b5-bb6f-94b4061d1962" />
   
   
-  <br><br>
+  <br>
       <p></p>
-    <a href="https://hits.sh/github.com/kitimeou/"><img alt="Hits" src="https://hits.sh/github.com/kitimeou.svg?label=bats%20(%E0%B9%91%E1%B5%94%E2%A4%99%E1%B5%94%E0%B9%91)&color=370808&labelColor=c91212"/></a>
-    
+<a href="https://hits.sh/github.com/kitimeou/"><img alt="Hits" src="https://hits.sh/github.com/kitimeou.svg?label=bats%20%F0%9F%A6%87&color=2d2626&labelColor=8b0d0d"/></a>
+    <br><br>
   " night of the devourer ..."
   <br><br>
 
