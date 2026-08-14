@@ -16,9 +16,8 @@
 
   <!-- 2. The centered text links -->
 <p></p>
-    <a href="https://kitamori.carrd.co/">carrd</a> &nbsp;
     <a href="https://nightofthedevourer.atabook.org/">atabook</a> &nbsp;
-    <a href="https://rentry.co/nokitkat">rentry♡</a>
+    <a href="https://fluffle.cc/poutatoes">rentry♡</a>
   </p>
 
 <img width="350" height="350" alt="3bf745bc-68b0-4ddc-8d01-4ab54fbb824f" src="https://github.com/user-attachments/assets/cfa9737b-d7d7-4bf8-9830-6113efbe7b03" />
