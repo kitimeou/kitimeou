@@ -14,7 +14,7 @@
 
   <!-- 2. The centered text links -->
 <p></p>
-    <a href="https://nightofthedevourer.atabook.org/">atabook</a> &nbsp;
+    <a href="https://sunnydaysss.atabook.org/">atabook</a> &nbsp;
     <a href="https://fluffle.cc/poutatoes">rentry♡</a>
   </p>
 
